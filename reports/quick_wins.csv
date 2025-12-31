@@ -1,0 +1,141 @@
+date,query,page,clicks,impressions,position,ctr
+2024-08-05,apartments for rent kilimani,/rentals/kilimani,52,1900,6.2,2.736842105263158
+2024-08-22,apartments for rent kilimani,/rentals/kilimani,49,1850,6.4,2.6486486486486487
+2024-10-07,apartments for rent kilimani,/rentals/kilimani,46,1820,6.9,2.5274725274725274
+2024-10-24,apartments for rent kilimani,/rentals/kilimani,43,1760,7.1,2.4431818181818183
+2024-09-06,apartments for rent kilimani,/rentals/kilimani,44,1750,7.0,2.5142857142857142
+2024-07-18,apartments for rent kilimani,/rentals/kilimani,45,1720,6.6,2.616279069767442
+2024-08-05,apartments for rent ruaka,/rentals/ruaka,41,1700,6.7,2.411764705882353
+2024-11-08,apartments for rent kilimani,/rentals/kilimani,38,1700,7.9,2.235294117647059
+2024-09-23,apartments for rent kilimani,/rentals/kilimani,40,1680,7.3,2.380952380952381
+2024-11-25,apartments for rent kilimani,/rentals/kilimani,36,1660,8.1,2.1686746987951806
+2024-07-03,apartments for rent kilimani,/rentals/kilimani,42,1650,6.8,2.5454545454545454
+2024-08-22,apartments for rent ruaka,/rentals/ruaka,39,1640,6.9,2.3780487804878048
+2024-11-08,property management nairobi,/services/property-management,9,1620,11.6,0.5555555555555556
+2024-10-07,property management nairobi,/services/property-management,11,1600,10.7,0.6875
+2024-11-25,property management nairobi,/services/property-management,8,1600,11.8,0.5
+2024-10-07,apartments for rent ruaka,/rentals/ruaka,35,1580,7.5,2.2151898734177213
+2024-12-06,apartments for rent kilimani,/rentals/kilimani,31,1580,8.6,1.9620253164556962
+2024-10-24,property management nairobi,/services/property-management,10,1580,10.9,0.6329113924050633
+2024-12-06,property management nairobi,/services/property-management,7,1580,12.4,0.44303797468354433
+2024-08-22,property management nairobi,/services/property-management,15,1560,9.9,0.9615384615384616
+2024-10-24,apartments for rent ruaka,/rentals/ruaka,34,1540,7.7,2.207792207792208
+2024-12-20,property management nairobi,/services/property-management,6,1540,12.8,0.38961038961038963
+2024-09-06,property management nairobi,/services/property-management,11,1520,10.8,0.7236842105263158
+2024-09-06,apartments for rent ruaka,/rentals/ruaka,33,1500,7.6,2.1999999999999997
+2024-12-20,apartments for rent kilimani,/rentals/kilimani,28,1500,9.0,1.866666666666667
+2024-07-18,apartments for rent ruaka,/rentals/ruaka,36,1490,7.0,2.4161073825503356
+2024-09-23,property management nairobi,/services/property-management,10,1490,11.0,0.6711409395973155
+2024-11-08,apartments for rent ruaka,/rentals/ruaka,28,1480,8.4,1.891891891891892
+2024-08-05,property management nairobi,/services/property-management,14,1480,10.1,0.945945945945946
+2024-09-23,apartments for rent ruaka,/rentals/ruaka,31,1460,7.8,2.1232876712328768
+2024-11-25,apartments for rent ruaka,/rentals/ruaka,26,1440,8.7,1.8055555555555554
+2024-07-03,apartments for rent ruaka,/rentals/ruaka,34,1420,7.1,2.3943661971830985
+2024-08-22,1 bedroom apartment kilimani,/rentals/kilimani,31,1360,6.0,2.2794117647058822
+2024-12-06,apartments for rent ruaka,/rentals/ruaka,22,1360,9.2,1.6176470588235297
+2024-11-08,property management companies in nairobi,/services/property-management,6,1340,13.0,0.44776119402985076
+2024-10-07,1 bedroom apartment kilimani,/rentals/kilimani,30,1320,6.7,2.272727272727273
+2024-07-18,property management nairobi,/services/property-management,13,1320,10.4,0.9848484848484848
+2024-10-07,property management companies in nairobi,/services/property-management,8,1320,12.0,0.6060606060606061
+2024-11-25,property management companies in nairobi,/services/property-management,6,1320,13.2,0.45454545454545453
+2024-10-24,property management companies in nairobi,/services/property-management,7,1300,12.3,0.5384615384615384
+2024-08-05,1 bedroom apartment kilimani,/rentals/kilimani,33,1290,6.1,2.558139534883721
+2024-12-20,apartments for rent ruaka,/rentals/ruaka,19,1290,9.6,1.4728682170542635
+2024-12-06,property management companies in nairobi,/services/property-management,5,1290,13.9,0.3875968992248062
+2024-10-24,1 bedroom apartment kilimani,/rentals/kilimani,28,1280,6.8,2.1875
+2024-08-22,2 bedroom apartment kilimani,/rentals/kilimani,23,1280,8.1,1.7968749999999998
+2024-10-07,2 bedroom apartment kilimani,/rentals/kilimani,20,1260,9.2,1.5873015873015872
+2024-09-06,property management companies in nairobi,/services/property-management,8,1260,12.2,0.6349206349206349
+2024-12-20,property management companies in nairobi,/services/property-management,4,1260,14.3,0.31746031746031744
+2024-07-03,property management nairobi,/services/property-management,12,1250,10.6,0.96
+2024-09-06,1 bedroom apartment kilimani,/rentals/kilimani,27,1240,6.9,2.1774193548387095
+2024-11-08,1 bedroom apartment kilimani,/rentals/kilimani,24,1240,7.6,1.935483870967742
+2024-08-22,property management companies in nairobi,/services/property-management,10,1240,11.2,0.8064516129032258
+2024-09-23,property management companies in nairobi,/services/property-management,7,1230,12.4,0.5691056910569106
+2024-10-24,2 bedroom apartment kilimani,/rentals/kilimani,19,1220,9.4,1.557377049180328
+2024-09-23,1 bedroom apartment kilimani,/rentals/kilimani,25,1210,7.1,2.066115702479339
+2024-11-25,1 bedroom apartment kilimani,/rentals/kilimani,22,1210,7.9,1.8181818181818181
+2024-08-05,2 bedroom apartment kilimani,/rentals/kilimani,24,1210,8.3,1.9834710743801653
+2024-08-22,studio apartment kilimani,/rentals/kilimani,21,1200,7.5,1.7500000000000002
+2024-09-06,2 bedroom apartment kilimani,/rentals/kilimani,18,1190,9.6,1.5126050420168067
+2024-11-08,2 bedroom apartment kilimani,/rentals/kilimani,16,1190,10.3,1.3445378151260505
+2024-07-18,1 bedroom apartment kilimani,/rentals/kilimani,29,1180,6.4,2.457627118644068
+2024-12-06,1 bedroom apartment kilimani,/rentals/kilimani,19,1160,8.5,1.6379310344827587
+2024-09-23,2 bedroom apartment kilimani,/rentals/kilimani,17,1160,9.9,1.4655172413793103
+2024-11-25,2 bedroom apartment kilimani,/rentals/kilimani,15,1160,10.6,1.293103448275862
+2024-08-05,property management companies in nairobi,/services/property-management,11,1160,11.0,0.9482758620689655
+2024-10-07,studio apartment kilimani,/rentals/kilimani,19,1150,8.2,1.652173913043478
+2024-07-03,1 bedroom apartment kilimani,/rentals/kilimani,26,1120,6.3,2.3214285714285716
+2024-08-05,studio apartment kilimani,/rentals/kilimani,20,1120,7.6,1.7857142857142856
+2024-12-06,2 bedroom apartment kilimani,/rentals/kilimani,13,1120,11.2,1.1607142857142858
+2024-10-24,studio apartment kilimani,/rentals/kilimani,17,1110,8.5,1.5315315315315314
+2024-12-20,1 bedroom apartment kilimani,/rentals/kilimani,17,1100,8.9,1.5454545454545454
+2024-07-18,2 bedroom apartment kilimani,/rentals/kilimani,20,1100,8.9,1.8181818181818181
+2024-09-06,studio apartment kilimani,/rentals/kilimani,16,1080,8.6,1.4814814814814816
+2024-12-20,2 bedroom apartment kilimani,/rentals/kilimani,12,1080,11.6,1.1111111111111112
+2024-11-08,studio apartment kilimani,/rentals/kilimani,14,1070,9.2,1.3084112149532712
+2024-07-03,2 bedroom apartment kilimani,/rentals/kilimani,21,1040,8.7,2.019230769230769
+2024-09-23,studio apartment kilimani,/rentals/kilimani,15,1040,8.9,1.4423076923076923
+2024-11-25,studio apartment kilimani,/rentals/kilimani,13,1040,9.5,1.25
+2024-07-18,property management companies in nairobi,/services/property-management,10,1040,11.6,0.9615384615384616
+2024-08-22,1 bedroom ruaka apartment,/rentals/ruaka,18,1020,8.0,1.7647058823529411
+2024-12-06,studio apartment kilimani,/rentals/kilimani,11,1020,9.9,1.0784313725490196
+2024-07-18,studio apartment kilimani,/rentals/kilimani,17,1010,8.1,1.6831683168316833
+2024-07-03,studio apartment kilimani,/rentals/kilimani,18,980,7.9,1.8367346938775513
+2024-08-05,1 bedroom ruaka apartment,/rentals/ruaka,17,980,8.2,1.7346938775510203
+2024-12-20,studio apartment kilimani,/rentals/kilimani,10,980,10.4,1.0204081632653061
+2024-07-03,property management companies in nairobi,/services/property-management,9,980,11.8,0.9183673469387756
+2024-10-07,1 bedroom ruaka apartment,/rentals/ruaka,14,970,9.0,1.443298969072165
+2024-11-08,real estate website kenya,/blog/house-hunting-tips,4,960,14.8,0.4166666666666667
+2024-10-24,1 bedroom ruaka apartment,/rentals/ruaka,13,950,9.2,1.368421052631579
+2024-09-06,1 bedroom ruaka apartment,/rentals/ruaka,13,940,9.2,1.3829787234042552
+2024-10-07,real estate website kenya,/blog/house-hunting-tips,6,940,13.5,0.6382978723404255
+2024-11-25,real estate website kenya,/blog/house-hunting-tips,4,940,15.0,0.425531914893617
+2024-08-22,real estate website kenya,/blog/house-hunting-tips,8,920,12.6,0.8695652173913043
+2024-10-24,real estate website kenya,/blog/house-hunting-tips,6,920,13.7,0.6521739130434783
+2024-09-23,1 bedroom ruaka apartment,/rentals/ruaka,12,910,9.5,1.3186813186813187
+2024-07-18,1 bedroom ruaka apartment,/rentals/ruaka,15,900,8.8,1.6666666666666667
+2024-11-08,1 bedroom ruaka apartment,/rentals/ruaka,10,900,10.1,1.1111111111111112
+2024-09-06,real estate website kenya,/blog/house-hunting-tips,5,900,13.8,0.5555555555555556
+2024-11-08,how to rent a house in nairobi,/blog/house-hunting-tips,5,900,14.6,0.5555555555555556
+2024-11-25,1 bedroom ruaka apartment,/rentals/ruaka,9,880,10.4,1.0227272727272727
+2024-09-23,real estate website kenya,/blog/house-hunting-tips,5,880,14.0,0.5681818181818182
+2024-11-25,how to rent a house in nairobi,/blog/house-hunting-tips,5,880,14.8,0.5681818181818182
+2024-10-07,how to rent a house in nairobi,/blog/house-hunting-tips,7,870,13.3,0.8045977011494253
+2024-07-03,1 bedroom ruaka apartment,/rentals/ruaka,16,860,8.4,1.8604651162790697
+2024-08-22,how to rent a house in nairobi,/blog/house-hunting-tips,9,860,11.7,1.0465116279069768
+2024-08-05,real estate website kenya,/blog/house-hunting-tips,7,860,13.0,0.813953488372093
+2024-10-24,how to rent a house in nairobi,/blog/house-hunting-tips,7,850,13.4,0.823529411764706
+2024-12-06,1 bedroom ruaka apartment,/rentals/ruaka,8,840,11.0,0.9523809523809524
+2024-09-06,how to rent a house in nairobi,/blog/house-hunting-tips,6,840,13.6,0.7142857142857143
+2024-11-08,moving checklist kenya,/blog/moving-checklist,10,820,8.9,1.2195121951219512
+2024-08-05,how to rent a house in nairobi,/blog/house-hunting-tips,8,820,12.0,0.975609756097561
+2024-09-23,how to rent a house in nairobi,/blog/house-hunting-tips,6,810,13.9,0.7407407407407408
+2024-11-25,moving checklist kenya,/blog/moving-checklist,9,800,9.1,1.125
+2024-12-20,1 bedroom ruaka apartment,/rentals/ruaka,7,800,11.4,0.8750000000000001
+2024-10-07,moving checklist kenya,/blog/moving-checklist,12,790,8.1,1.5189873417721518
+2024-07-18,real estate website kenya,/blog/house-hunting-tips,6,790,13.2,0.7594936708860759
+2024-09-06,moving checklist kenya,/blog/moving-checklist,12,770,8.2,1.5584415584415585
+2024-10-24,moving checklist kenya,/blog/moving-checklist,11,770,8.3,1.4285714285714286
+2024-08-22,moving checklist kenya,/blog/moving-checklist,15,760,7.3,1.9736842105263157
+2024-12-06,moving checklist kenya,/blog/moving-checklist,7,760,9.8,0.9210526315789472
+2024-09-23,moving checklist kenya,/blog/moving-checklist,11,740,8.4,1.4864864864864866
+2024-07-03,real estate website kenya,/blog/house-hunting-tips,7,740,12.9,0.945945945945946
+2024-08-05,moving checklist kenya,/blog/moving-checklist,16,720,7.1,2.2222222222222223
+2024-12-20,moving checklist kenya,/blog/moving-checklist,6,720,10.2,0.8333333333333334
+2024-07-18,how to rent a house in nairobi,/blog/house-hunting-tips,7,720,12.8,0.9722222222222222
+2024-07-03,how to rent a house in nairobi,/blog/house-hunting-tips,6,680,13.1,0.8823529411764706
+2024-11-08,house hunting tips kenya,/blog/house-hunting-tips,8,670,9.6,1.1940298507462688
+2024-10-07,house hunting tips kenya,/blog/house-hunting-tips,10,660,8.5,1.5151515151515151
+2024-07-18,moving checklist kenya,/blog/moving-checklist,13,650,7.8,2.0
+2024-08-22,house hunting tips kenya,/blog/house-hunting-tips,13,650,7.9,2.0
+2024-11-25,house hunting tips kenya,/blog/house-hunting-tips,7,650,9.9,1.0769230769230769
+2024-09-06,house hunting tips kenya,/blog/house-hunting-tips,10,640,8.6,1.5625
+2024-10-24,house hunting tips kenya,/blog/house-hunting-tips,9,640,8.7,1.40625
+2024-08-05,house hunting tips kenya,/blog/house-hunting-tips,14,620,7.7,2.258064516129032
+2024-12-06,house hunting tips kenya,/blog/house-hunting-tips,6,620,10.6,0.967741935483871
+2024-07-03,moving checklist kenya,/blog/moving-checklist,14,610,7.6,2.2950819672131146
+2024-09-23,house hunting tips kenya,/blog/house-hunting-tips,9,610,8.9,1.4754098360655739
+2024-12-20,house hunting tips kenya,/blog/house-hunting-tips,5,590,11.0,0.847457627118644
+2024-07-18,house hunting tips kenya,/blog/house-hunting-tips,12,560,8.0,2.142857142857143
+2024-07-03,house hunting tips kenya,/blog/house-hunting-tips,11,520,8.2,2.1153846153846154
